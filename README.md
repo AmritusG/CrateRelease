@@ -18,7 +18,7 @@ library as 0.16.4, so updating needs no migration and going back keeps everythin
 
 ### Browse
 - Add any number of folders or drives (**Add Folder…** in the sidebar). MaCrate indexes every video in them, makes
-  thumbnails and shows them in a grid whose cell size and fields (length, rating, frame rate, resolution, codec — read from the file's header, MKV, WebM, AVI and MXF included, …) you choose (**View ▸ Settings**, `Cmd-J`).
+  thumbnails and shows them in a grid whose cell size and fields (length, rating, frame rate, resolution, codec, …) you choose (**View ▸ Settings**, `Cmd-J`).
 - Browse by folder in the sidebar, or search and filter across the whole library.
 - Press `Space` to preview a clip: it plays from the first frame and loops, with sound, frame by frame if you step.
 - DXV (DXT1, DXT5, YCG6, YG10) and HAP (Hap1, Hap5, HapY, HapM, HapA) are first-class; H.264, HEVC, ProRes and the
