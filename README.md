@@ -4,9 +4,9 @@ A clip library for VJs and visual artists on macOS. Point it at your video folde
 brief and measure your clips, then send them to Resolume Arena. No import step: MaCrate watches the folders and keeps
 up as files change.
 
-**Current version: 0.18.0** — [download MaCrate-0.18.0.dmg](https://github.com/AmritusG/CrateRelease/releases/download/v0.18.0/MaCrate-0.18.0.dmg)
-([SHA-256](https://github.com/AmritusG/CrateRelease/releases/download/v0.18.0/MaCrate-0.18.0.dmg.sha256),
-[release notes](https://github.com/AmritusG/CrateRelease/releases/tag/v0.18.0)).
+**Current version: 0.18.1** — [download MaCrate-0.18.1.dmg](https://github.com/AmritusG/CrateRelease/releases/download/v0.18.1/MaCrate-0.18.1.dmg)
+([SHA-256](https://github.com/AmritusG/CrateRelease/releases/download/v0.18.1/MaCrate-0.18.1.dmg.sha256),
+[release notes](https://github.com/AmritusG/CrateRelease/releases/tag/v0.18.1)).
 Universal (Apple Silicon and Intel), macOS 14 or later, signed and notarized.
 
 0.17.0 is MaCrate rebuilt in Rust on the cross-platform core it shares with Glance. It reads and writes the same
@@ -18,7 +18,7 @@ library as 0.16.4, so updating needs no migration and going back keeps everythin
 
 ### Browse
 - Add any number of folders or drives (**Add Folder…** in the sidebar). MaCrate indexes every video in them, makes
-  thumbnails and shows them in a grid whose cell size and fields (length, rating, frame rate, resolution, codec, …) you choose (**View ▸ Settings**, `Cmd-J`).
+  thumbnails and shows them in a grid whose cell size and fields (length, rating, frame rate, resolution, codec — read from the file's header, MKV, WebM, AVI and MXF included, …) you choose (**View ▸ Settings**, `Cmd-J`).
 - Browse by folder in the sidebar, or search and filter across the whole library.
 - Press `Space` to preview a clip: it plays from the first frame and loops, with sound, frame by frame if you step.
 - DXV (DXT1, DXT5, YCG6, YG10) and HAP (Hap1, Hap5, HapY, HapM, HapA) are first-class; H.264, HEVC, ProRes and the
@@ -55,12 +55,12 @@ Arena, locally or over the network, optionally triggering it after it loads.
 
 ## Installation
 
-1. Download `MaCrate-0.18.0.dmg` from the [latest release](https://github.com/AmritusG/CrateRelease/releases/latest).
+1. Download `MaCrate-0.18.1.dmg` from the [latest release](https://github.com/AmritusG/CrateRelease/releases/latest).
 2. (Optional) Verify it:
    ```bash
-   shasum -a 256 MaCrate-0.18.0.dmg
+   shasum -a 256 MaCrate-0.18.1.dmg
    ```
-   Compare with `MaCrate-0.18.0.dmg.sha256` in the release.
+   Compare with `MaCrate-0.18.1.dmg.sha256` in the release.
 3. Open the DMG and drag **MaCrate** to **Applications**.
 
 The DMG and the app are signed with an Apple Developer ID (Team `3A3L2C6DFB`) and notarized by Apple, so Gatekeeper
@@ -73,7 +73,7 @@ over it; your library and settings stay as they are.
 
 ## Known issues
 
-See the [open issues](https://github.com/AmritusG/CrateRelease/issues) and each release's notes. In 0.18.0 (and 0.17.0–0.17.4): dropping
+See the [open issues](https://github.com/AmritusG/CrateRelease/issues) and each release's notes. In 0.18.1 (and 0.17.0–0.18.0): dropping
 a folder can crash MaCrate when the app it was dragged from quits right after the drop (a macOS bug; drag from Finder
 or use **Add Folder…**).
 
